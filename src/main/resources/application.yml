@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: noctil-xml-to-json-batch
+  main:
+    banner-mode: off
+  datasource:
+    url: jdbc:h2:mem:batchdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  batch:
+    job:
+      enabled: true
+    jdbc:
+      initialize-schema: always
+
+app:
+  chunk-size: 100
+
+logging:
+  level:
+    root: INFO
+    org.springframework.batch: INFO

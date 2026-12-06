@@ -1,0 +1,15 @@
+# Example of an alternative mapping: different root name, field names and transform.
+rootName: Tracks
+recordElement: RECORDING
+
+fields:
+  Song:
+    source: RECORDING-TITLE-COLLECTING-SOCIETY
+    transform: lowercase
+
+  Performers:
+    source: MAIN-ARTISTS/MAIN-ARTIST
+    type: array
+    item:
+      Name:
+        source: MAIN-ARTIST-NAME-COLLECTING-SOCIETY

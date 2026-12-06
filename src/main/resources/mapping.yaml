@@ -1,0 +1,23 @@
+# XML -> JSON mapping used by the batch job.
+#
+# Paths are relative to the <RECORDING> element. Slash-separated segments navigate
+# child elements. A segment starting with '@' reads an XML attribute.
+#
+# type: scalar (default) | array
+# transform: none | uppercase | lowercase | trim
+
+rootName: Recordings
+recordElement: RECORDING
+
+fields:
+  Title:
+    source: RECORDING-TITLE-COLLECTING-SOCIETY
+    transform: uppercase
+
+  MainArtists:
+    source: MAIN-ARTISTS/MAIN-ARTIST
+    type: array
+    item:
+      Artist:
+        source: MAIN-ARTIST-NAME-COLLECTING-SOCIETY
+        transform: uppercase

@@ -1,0 +1,17 @@
+target/
+output/
+*.log
+*.tmp
+
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+.DS_Store
+Thumbs.db
+
+# Keep the Maven wrapper JAR even though JARs are otherwise ignored.
+!/.mvn/wrapper/maven-wrapper.jar
