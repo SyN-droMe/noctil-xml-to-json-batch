@@ -1,4 +1,4 @@
-# Noctil XML → JSON Spring Batch
+# XML → JSON Spring Batch
 
 [![build](https://github.com/SyN-droMe/noctil-xml-to-json-batch/actions/workflows/build.yml/badge.svg)](https://github.com/SyN-droMe/noctil-xml-to-json-batch/actions/workflows/build.yml)
 
