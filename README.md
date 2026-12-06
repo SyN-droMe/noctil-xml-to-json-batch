@@ -1,5 +1,7 @@
 # Noctil XML → JSON Spring Batch
 
+[![build](https://github.com/SyN-droMe/noctil-xml-to-json-batch/actions/workflows/build.yml/badge.svg)](https://github.com/SyN-droMe/noctil-xml-to-json-batch/actions/workflows/build.yml)
+
 A streaming **Spring Batch** application that converts a large `SDEG-PLAYED-RECORDINGS` XML file into the required JSON format without loading the whole document into memory.
 
 ## Problem
